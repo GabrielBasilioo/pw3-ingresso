@@ -19,6 +19,7 @@ public class Filme {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ID_FILME")
     private Long id;
+
     @Column(name="TX_NOME")
     private String nome;
 
